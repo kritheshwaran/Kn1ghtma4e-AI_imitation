@@ -1,0 +1,818 @@
+{
+  "policies": {
+    "classifier (combined baseline)": {
+      "overall": {
+        "positions": 13474,
+        "coverage": 0.9998515659789223,
+        "top1": 0.2693335312453614,
+        "top1_when_covered": 0.26937351543942994,
+        "top3": 0.4902033546088764,
+        "mean_prob_of_actual_move": 0.1867746076676306,
+        "mean_nll": 2.840200207337738
+      },
+      "by": {
+        "phase": {
+          "endgame": {
+            "positions": 3421,
+            "coverage": 0.9997076878105817,
+            "top1": 0.21806489330605086,
+            "top1_when_covered": 0.21812865497076023,
+            "top3": 0.45513007892429114,
+            "mean_prob_of_actual_move": 0.1770929829289426,
+            "mean_nll": 2.774746525214258
+          },
+          "middlegame": {
+            "positions": 6116,
+            "coverage": 0.999836494440811,
+            "top1": 0.19424460431654678,
+            "top1_when_covered": 0.19427636958299263,
+            "top3": 0.37034009156311315,
+            "mean_prob_of_actual_move": 0.13545099192763954,
+            "mean_nll": 3.429498940066189
+          },
+          "opening": {
+            "positions": 3937,
+            "coverage": 1.0,
+            "top1": 0.4305308610617221,
+            "top1_when_covered": 0.4305308610617221,
+            "top3": 0.7068834137668275,
+            "mean_prob_of_actual_move": 0.27491686626473716,
+            "mean_nll": 1.9816190534584384
+          }
+        },
+        "colour": {
+          "black": {
+            "positions": 6387,
+            "coverage": 1.0,
+            "top1": 0.2647565367152028,
+            "top1_when_covered": 0.2647565367152028,
+            "top3": 0.4905276342570847,
+            "mean_prob_of_actual_move": 0.18348812226143835,
+            "mean_nll": 2.8467072604601182
+          },
+          "white": {
+            "positions": 7087,
+            "coverage": 0.9997177931423734,
+            "top1": 0.2734584450402145,
+            "top1_when_covered": 0.27353563867325337,
+            "top3": 0.4899111048398476,
+            "mean_prob_of_actual_move": 0.18973647902212834,
+            "mean_nll": 2.834335871470253
+          }
+        },
+        "move_frequency": {
+          "common": {
+            "positions": 10900,
+            "coverage": 1.0,
+            "top1": 0.3244954128440367,
+            "top1_when_covered": 0.3244954128440367,
+            "top3": 0.5852293577981651,
+            "mean_prob_of_actual_move": 0.22009008285260934,
+            "mean_nll": 2.2994949826058204
+          },
+          "rare": {
+            "positions": 2533,
+            "coverage": 1.0,
+            "top1": 0.036320568495854716,
+            "top1_when_covered": 0.036320568495854716,
+            "top3": 0.08922226608764311,
+            "mean_prob_of_actual_move": 0.046434725866642074,
+            "mean_nll": 4.9893116266831825
+          },
+          "unseen_in_training": {
+            "positions": 41,
+            "coverage": 0.9512195121951219,
+            "top1": 0.0,
+            "top1_when_covered": 0.0,
+            "top3": 0.0,
+            "mean_prob_of_actual_move": 0.0,
+            "mean_nll": 13.815510557964272
+          }
+        },
+        "opening_family": {
+          "d4 d5 Bf4 Nc6": {
+            "positions": 50,
+            "coverage": 1.0,
+            "top1": 0.46,
+            "top1_when_covered": 0.46,
+            "top3": 0.76,
+            "mean_prob_of_actual_move": 0.22499279052753127,
+            "mean_nll": 1.9475714784002778
+          },
+          "d4 d5 Nf3 Nc6": {
+            "positions": 40,
+            "coverage": 1.0,
+            "top1": 0.35,
+            "top1_when_covered": 0.35,
+            "top3": 0.675,
+            "mean_prob_of_actual_move": 0.21599407537093196,
+            "mean_nll": 1.928705242206556
+          },
+          "d4 d5 c3 Nc6": {
+            "positions": 30,
+            "coverage": 1.0,
+            "top1": 0.36666666666666664,
+            "top1_when_covered": 0.36666666666666664,
+            "top3": 0.7666666666666667,
+            "mean_prob_of_actual_move": 0.23176468209839055,
+            "mean_nll": 1.9334184860800456
+          },
+          "d4 d5 c4 dxc4": {
+            "positions": 40,
+            "coverage": 1.0,
+            "top1": 0.275,
+            "top1_when_covered": 0.275,
+            "top3": 0.525,
+            "mean_prob_of_actual_move": 0.18559382750794065,
+            "mean_nll": 2.741974201248346
+          },
+          "d4 e5 dxe5 d5": {
+            "positions": 40,
+            "coverage": 1.0,
+            "top1": 0.625,
+            "top1_when_covered": 0.625,
+            "top3": 0.75,
+            "mean_prob_of_actual_move": 0.2843442541633598,
+            "mean_nll": 1.83415984426713
+          },
+          "e4 c5 Nf3 Nc6": {
+            "positions": 40,
+            "coverage": 1.0,
+            "top1": 0.325,
+            "top1_when_covered": 0.325,
+            "top3": 0.625,
+            "mean_prob_of_actual_move": 0.23956992275100236,
+            "mean_nll": 2.2288143112497307
+          },
+          "e4 c5 d4 cxd4": {
+            "positions": 40,
+            "coverage": 1.0,
+            "top1": 0.575,
+            "top1_when_covered": 0.575,
+            "top3": 0.8,
+            "mean_prob_of_actual_move": 0.34143463570182014,
+            "mean_nll": 1.7666380097843497
+          },
+          "e4 c6 d4 d5": {
+            "positions": 70,
+            "coverage": 1.0,
+            "top1": 0.5714285714285714,
+            "top1_when_covered": 0.5714285714285714,
+            "top3": 0.7571428571428571,
+            "mean_prob_of_actual_move": 0.3075789582178762,
+            "mean_nll": 1.7506597879233432
+          },
+          "e4 d5 d4 dxe4": {
+            "positions": 70,
+            "coverage": 1.0,
+            "top1": 0.37142857142857144,
+            "top1_when_covered": 0.37142857142857144,
+            "top3": 0.6857142857142857,
+            "mean_prob_of_actual_move": 0.23448903111495442,
+            "mean_nll": 2.082582859676235
+          },
+          "e4 d5 e5 Nc6": {
+            "positions": 50,
+            "coverage": 1.0,
+            "top1": 0.32,
+            "top1_when_covered": 0.32,
+            "top3": 0.72,
+            "mean_prob_of_actual_move": 0.1989981995205458,
+            "mean_nll": 2.3278563102057213
+          },
+          "e4 d5 exd5 Qxd5": {
+            "positions": 158,
+            "coverage": 1.0,
+            "top1": 0.5,
+            "top1_when_covered": 0.5,
+            "top3": 0.689873417721519,
+            "mean_prob_of_actual_move": 0.2875340314051968,
+            "mean_nll": 1.9358995397401064
+          },
+          "e4 d5 exd5 e5": {
+            "positions": 60,
+            "coverage": 1.0,
+            "top1": 0.3333333333333333,
+            "top1_when_covered": 0.3333333333333333,
+            "top3": 0.6333333333333333,
+            "mean_prob_of_actual_move": 0.22257601697579302,
+            "mean_nll": 2.211263086768243
+          },
+          "e4 e5 Bc4 Nc6": {
+            "positions": 170,
+            "coverage": 1.0,
+            "top1": 0.40588235294117647,
+            "top1_when_covered": 0.40588235294117647,
+            "top3": 0.7176470588235294,
+            "mean_prob_of_actual_move": 0.28446815991856506,
+            "mean_nll": 1.9219154217426184
+          },
+          "e4 e5 Bc4 Nf6": {
+            "positions": 40,
+            "coverage": 1.0,
+            "top1": 0.325,
+            "top1_when_covered": 0.325,
+            "top3": 0.75,
+            "mean_prob_of_actual_move": 0.2680916454113004,
+            "mean_nll": 2.108223783468254
+          },
+          "e4 e5 Nc3 Nc6": {
+            "positions": 47,
+            "coverage": 1.0,
+            "top1": 0.46808510638297873,
+            "top1_when_covered": 0.46808510638297873,
+            "top3": 0.6595744680851063,
+            "mean_prob_of_actual_move": 0.2856878405034578,
+            "mean_nll": 1.788427522689654
+          },
+          "e4 e5 Nf3 Bc5": {
+            "positions": 40,
+            "coverage": 1.0,
+            "top1": 0.35,
+            "top1_when_covered": 0.35,
+            "top3": 0.7,
+            "mean_prob_of_actual_move": 0.2713776333760486,
+            "mean_nll": 1.8475073498229313
+          },
+          "e4 e5 Nf3 Nc6": {
+            "positions": 849,
+            "coverage": 1.0,
+            "top1": 0.5041224970553593,
+            "top1_when_covered": 0.5041224970553593,
+            "top3": 0.7432273262661955,
+            "mean_prob_of_actual_move": 0.30743526414295563,
+            "mean_nll": 1.8126510936461038
+          },
+          "e4 e5 Nf3 Nf6": {
+            "positions": 59,
+            "coverage": 1.0,
+            "top1": 0.4745762711864407,
+            "top1_when_covered": 0.4745762711864407,
+            "top3": 0.7796610169491526,
+            "mean_prob_of_actual_move": 0.30419174436239105,
+            "mean_nll": 1.6031527089073794
+          },
+          "e4 e5 Nf3 d5": {
+            "positions": 100,
+            "coverage": 1.0,
+            "top1": 0.39,
+            "top1_when_covered": 0.39,
+            "top3": 0.71,
+            "mean_prob_of_actual_move": 0.27811539660891965,
+            "mean_nll": 1.9832278028390555
+          },
+          "e4 e5 Nf3 d6": {
+            "positions": 99,
+            "coverage": 1.0,
+            "top1": 0.42424242424242425,
+            "top1_when_covered": 0.42424242424242425,
+            "top3": 0.6666666666666666,
+            "mean_prob_of_actual_move": 0.2590399095940527,
+            "mean_nll": 2.113311476754829
+          },
+          "e4 e5 Nf3 f6": {
+            "positions": 30,
+            "coverage": 1.0,
+            "top1": 0.43333333333333335,
+            "top1_when_covered": 0.43333333333333335,
+            "top3": 0.5333333333333333,
+            "mean_prob_of_actual_move": 0.256916545985743,
+            "mean_nll": 2.239156503731566
+          },
+          "e4 e5 Qh5 Nc6": {
+            "positions": 30,
+            "coverage": 1.0,
+            "top1": 0.5,
+            "top1_when_covered": 0.5,
+            "top3": 0.8666666666666667,
+            "mean_prob_of_actual_move": 0.3372109484680469,
+            "mean_nll": 1.5775988236394758
+          },
+          "e4 e5 d3 Nc6": {
+            "positions": 40,
+            "coverage": 1.0,
+            "top1": 0.35,
+            "top1_when_covered": 0.35,
+            "top3": 0.725,
+            "mean_prob_of_actual_move": 0.2631513646033581,
+            "mean_nll": 1.9829097191210105
+          },
+          "e4 e5 d4 Nc6": {
+            "positions": 50,
+            "coverage": 1.0,
+            "top1": 0.3,
+            "top1_when_covered": 0.3,
+            "top3": 0.6,
+            "mean_prob_of_actual_move": 0.23480234558696578,
+            "mean_nll": 2.316008365325486
+          },
+          "e4 e5 d4 Nf6": {
+            "positions": 30,
+            "coverage": 1.0,
+            "top1": 0.5,
+            "top1_when_covered": 0.5,
+            "top3": 0.8,
+            "mean_prob_of_actual_move": 0.344328276797391,
+            "mean_nll": 1.7972727971916873
+          },
+          "e4 e5 d4 d6": {
+            "positions": 60,
+            "coverage": 1.0,
+            "top1": 0.5,
+            "top1_when_covered": 0.5,
+            "top3": 0.75,
+            "mean_prob_of_actual_move": 0.2737988829761331,
+            "mean_nll": 1.9509375447406354
+          },
+          "e4 e5 d4 exd4": {
+            "positions": 344,
+            "coverage": 1.0,
+            "top1": 0.43023255813953487,
+            "top1_when_covered": 0.43023255813953487,
+            "top3": 0.747093023255814,
+            "mean_prob_of_actual_move": 0.30802773059277067,
+            "mean_nll": 1.8827387631276404
+          },
+          "e4 e6 d4 d5": {
+            "positions": 40,
+            "coverage": 1.0,
+            "top1": 0.525,
+            "top1_when_covered": 0.525,
+            "top3": 0.725,
+            "mean_prob_of_actual_move": 0.27675974690251615,
+            "mean_nll": 2.2068492947679923
+          },
+          "e4 e6 d4 d6": {
+            "positions": 40,
+            "coverage": 1.0,
+            "top1": 0.5,
+            "top1_when_covered": 0.5,
+            "top3": 0.75,
+            "mean_prob_of_actual_move": 0.2958731826738249,
+            "mean_nll": 1.6999207765168536
+          },
+          "g3 d5 Bg2 e5": {
+            "positions": 30,
+            "coverage": 1.0,
+            "top1": 0.3,
+            "top1_when_covered": 0.3,
+            "top3": 0.8,
+            "mean_prob_of_actual_move": 0.23696288036443958,
+            "mean_nll": 2.131522661635903
+          }
+        }
+      },
+      "confidence": [
+        {
+          "range": "0.0-0.2",
+          "positions": 3008,
+          "mean_confidence": 0.1581636508621004,
+          "accuracy": 0.09109042553191489
+        },
+        {
+          "range": "0.2-0.4",
+          "positions": 6397,
+          "mean_confidence": 0.29089150102580785,
+          "accuracy": 0.2068156948569642
+        },
+        {
+          "range": "0.4-0.6",
+          "positions": 2584,
+          "mean_confidence": 0.48221095686338855,
+          "accuracy": 0.380030959752322
+        },
+        {
+          "range": "0.6-0.8",
+          "positions": 975,
+          "mean_confidence": 0.7155022500903446,
+          "accuracy": 0.6584615384615384
+        },
+        {
+          "range": "0.8-1.0",
+          "positions": 508,
+          "mean_confidence": 0.9473552271267133,
+          "accuracy": 0.8031496062992126
+        }
+      ]
+    },
+    "ranker (experimental)": {
+      "overall": {
+        "positions": 13474,
+        "coverage": 1.0,
+        "top1": 0.3831082084013656,
+        "top1_when_covered": 0.3831082084013656,
+        "top3": 0.6370788184651922,
+        "mean_prob_of_actual_move": 0.24284997633119323,
+        "mean_nll": 2.122396084912608
+      },
+      "by": {
+        "phase": {
+          "endgame": {
+            "positions": 3421,
+            "coverage": 1.0,
+            "top1": 0.40251388482899736,
+            "top1_when_covered": 0.40251388482899736,
+            "top3": 0.668225665010231,
+            "mean_prob_of_actual_move": 0.2682105287165556,
+            "mean_nll": 1.8884875888637536
+          },
+          "middlegame": {
+            "positions": 6116,
+            "coverage": 1.0,
+            "top1": 0.35595160235448003,
+            "top1_when_covered": 0.35595160235448003,
+            "top3": 0.5850228907782865,
+            "mean_prob_of_actual_move": 0.21088021015031824,
+            "mean_nll": 2.3266794181083004
+          },
+          "opening": {
+            "positions": 3937,
+            "coverage": 1.0,
+            "top1": 0.4084328168656337,
+            "top1_when_covered": 0.4084328168656337,
+            "top3": 0.6908813817627635,
+            "mean_prob_of_actual_move": 0.270477266209759,
+            "mean_nll": 2.008300097906787
+          }
+        },
+        "colour": {
+          "black": {
+            "positions": 6387,
+            "coverage": 1.0,
+            "top1": 0.371066228276186,
+            "top1_when_covered": 0.371066228276186,
+            "top3": 0.6258024111476437,
+            "mean_prob_of_actual_move": 0.23728246514143084,
+            "mean_nll": 2.1576189314644076
+          },
+          "white": {
+            "positions": 7087,
+            "coverage": 1.0,
+            "top1": 0.3939607732467899,
+            "top1_when_covered": 0.3939607732467899,
+            "top3": 0.6472414279666996,
+            "mean_prob_of_actual_move": 0.2478675710777727,
+            "mean_nll": 2.0906522834555012
+          }
+        },
+        "move_frequency": {
+          "common": {
+            "positions": 10900,
+            "coverage": 1.0,
+            "top1": 0.38825688073394493,
+            "top1_when_covered": 0.38825688073394493,
+            "top3": 0.646697247706422,
+            "mean_prob_of_actual_move": 0.24878620806248083,
+            "mean_nll": 2.0932458036280477
+          },
+          "rare": {
+            "positions": 2533,
+            "coverage": 1.0,
+            "top1": 0.3616265298065535,
+            "top1_when_covered": 0.3616265298065535,
+            "top3": 0.5965258586656139,
+            "mean_prob_of_actual_move": 0.21731104054252892,
+            "mean_nll": 2.2440566673463533
+          },
+          "unseen_in_training": {
+            "positions": 41,
+            "coverage": 1.0,
+            "top1": 0.34146341463414637,
+            "top1_when_covered": 0.34146341463414637,
+            "top3": 0.5853658536585366,
+            "mean_prob_of_actual_move": 0.2424889636885467,
+            "mean_nll": 2.355854882398424
+          }
+        },
+        "opening_family": {
+          "d4 d5 Bf4 Nc6": {
+            "positions": 50,
+            "coverage": 1.0,
+            "top1": 0.44,
+            "top1_when_covered": 0.44,
+            "top3": 0.7,
+            "mean_prob_of_actual_move": 0.21003239531418733,
+            "mean_nll": 2.0478749077217886
+          },
+          "d4 d5 Nf3 Nc6": {
+            "positions": 40,
+            "coverage": 1.0,
+            "top1": 0.45,
+            "top1_when_covered": 0.45,
+            "top3": 0.7,
+            "mean_prob_of_actual_move": 0.24233648001763375,
+            "mean_nll": 2.025382825588127
+          },
+          "d4 d5 c3 Nc6": {
+            "positions": 30,
+            "coverage": 1.0,
+            "top1": 0.36666666666666664,
+            "top1_when_covered": 0.36666666666666664,
+            "top3": 0.6666666666666666,
+            "mean_prob_of_actual_move": 0.20721988997385019,
+            "mean_nll": 2.1935339968230054
+          },
+          "d4 d5 c4 dxc4": {
+            "positions": 40,
+            "coverage": 1.0,
+            "top1": 0.325,
+            "top1_when_covered": 0.325,
+            "top3": 0.675,
+            "mean_prob_of_actual_move": 0.20413996392977324,
+            "mean_nll": 2.2708094341210785
+          },
+          "d4 e5 dxe5 d5": {
+            "positions": 40,
+            "coverage": 1.0,
+            "top1": 0.4,
+            "top1_when_covered": 0.4,
+            "top3": 0.575,
+            "mean_prob_of_actual_move": 0.21482368351184858,
+            "mean_nll": 2.277633665137382
+          },
+          "e4 c5 Nf3 Nc6": {
+            "positions": 40,
+            "coverage": 1.0,
+            "top1": 0.425,
+            "top1_when_covered": 0.425,
+            "top3": 0.775,
+            "mean_prob_of_actual_move": 0.2817341864919528,
+            "mean_nll": 1.7953755861994012
+          },
+          "e4 c5 d4 cxd4": {
+            "positions": 40,
+            "coverage": 1.0,
+            "top1": 0.475,
+            "top1_when_covered": 0.475,
+            "top3": 0.7,
+            "mean_prob_of_actual_move": 0.28033957290010747,
+            "mean_nll": 1.8593368187889152
+          },
+          "e4 c6 d4 d5": {
+            "positions": 70,
+            "coverage": 1.0,
+            "top1": 0.5714285714285714,
+            "top1_when_covered": 0.5714285714285714,
+            "top3": 0.7571428571428571,
+            "mean_prob_of_actual_move": 0.30590987450125134,
+            "mean_nll": 1.7597202878768679
+          },
+          "e4 d5 d4 dxe4": {
+            "positions": 70,
+            "coverage": 1.0,
+            "top1": 0.37142857142857144,
+            "top1_when_covered": 0.37142857142857144,
+            "top3": 0.6714285714285714,
+            "mean_prob_of_actual_move": 0.26608011235999735,
+            "mean_nll": 2.082445276258338
+          },
+          "e4 d5 e5 Nc6": {
+            "positions": 50,
+            "coverage": 1.0,
+            "top1": 0.38,
+            "top1_when_covered": 0.38,
+            "top3": 0.64,
+            "mean_prob_of_actual_move": 0.231586908054987,
+            "mean_nll": 2.318799385119928
+          },
+          "e4 d5 exd5 Qxd5": {
+            "positions": 158,
+            "coverage": 1.0,
+            "top1": 0.5126582278481012,
+            "top1_when_covered": 0.5126582278481012,
+            "top3": 0.7278481012658228,
+            "mean_prob_of_actual_move": 0.3189734943738085,
+            "mean_nll": 1.7939072024275755
+          },
+          "e4 d5 exd5 e5": {
+            "positions": 60,
+            "coverage": 1.0,
+            "top1": 0.31666666666666665,
+            "top1_when_covered": 0.31666666666666665,
+            "top3": 0.65,
+            "mean_prob_of_actual_move": 0.16773609865320574,
+            "mean_nll": 2.51520295282023
+          },
+          "e4 e5 Bc4 Nc6": {
+            "positions": 170,
+            "coverage": 1.0,
+            "top1": 0.35294117647058826,
+            "top1_when_covered": 0.35294117647058826,
+            "top3": 0.6764705882352942,
+            "mean_prob_of_actual_move": 0.27718775550639907,
+            "mean_nll": 1.9779167812249274
+          },
+          "e4 e5 Bc4 Nf6": {
+            "positions": 40,
+            "coverage": 1.0,
+            "top1": 0.375,
+            "top1_when_covered": 0.375,
+            "top3": 0.675,
+            "mean_prob_of_actual_move": 0.2822901079356288,
+            "mean_nll": 1.8622242468339547
+          },
+          "e4 e5 Nc3 Nc6": {
+            "positions": 47,
+            "coverage": 1.0,
+            "top1": 0.3829787234042553,
+            "top1_when_covered": 0.3829787234042553,
+            "top3": 0.6808510638297872,
+            "mean_prob_of_actual_move": 0.2917977257051097,
+            "mean_nll": 1.8957736287934586
+          },
+          "e4 e5 Nf3 Bc5": {
+            "positions": 40,
+            "coverage": 1.0,
+            "top1": 0.4,
+            "top1_when_covered": 0.4,
+            "top3": 0.725,
+            "mean_prob_of_actual_move": 0.24542844876365555,
+            "mean_nll": 1.9573764910916516
+          },
+          "e4 e5 Nf3 Nc6": {
+            "positions": 849,
+            "coverage": 1.0,
+            "top1": 0.3792697290930506,
+            "top1_when_covered": 0.3792697290930506,
+            "top3": 0.7031802120141343,
+            "mean_prob_of_actual_move": 0.29276405075146833,
+            "mean_nll": 1.9136934523244882
+          },
+          "e4 e5 Nf3 Nf6": {
+            "positions": 59,
+            "coverage": 1.0,
+            "top1": 0.4745762711864407,
+            "top1_when_covered": 0.4745762711864407,
+            "top3": 0.6440677966101694,
+            "mean_prob_of_actual_move": 0.28332157384893275,
+            "mean_nll": 1.9449604941452185
+          },
+          "e4 e5 Nf3 d5": {
+            "positions": 100,
+            "coverage": 1.0,
+            "top1": 0.5,
+            "top1_when_covered": 0.5,
+            "top3": 0.72,
+            "mean_prob_of_actual_move": 0.3195527291958981,
+            "mean_nll": 1.9422804978916839
+          },
+          "e4 e5 Nf3 d6": {
+            "positions": 99,
+            "coverage": 1.0,
+            "top1": 0.3434343434343434,
+            "top1_when_covered": 0.3434343434343434,
+            "top3": 0.6868686868686869,
+            "mean_prob_of_actual_move": 0.2648299725892556,
+            "mean_nll": 2.013261375219711
+          },
+          "e4 e5 Nf3 f6": {
+            "positions": 30,
+            "coverage": 1.0,
+            "top1": 0.26666666666666666,
+            "top1_when_covered": 0.26666666666666666,
+            "top3": 0.8333333333333334,
+            "mean_prob_of_actual_move": 0.2841783471322295,
+            "mean_nll": 1.7468445896120846
+          },
+          "e4 e5 Qh5 Nc6": {
+            "positions": 30,
+            "coverage": 1.0,
+            "top1": 0.5,
+            "top1_when_covered": 0.5,
+            "top3": 0.7333333333333333,
+            "mean_prob_of_actual_move": 0.2852259484440826,
+            "mean_nll": 1.8418775103511258
+          },
+          "e4 e5 d3 Nc6": {
+            "positions": 40,
+            "coverage": 1.0,
+            "top1": 0.475,
+            "top1_when_covered": 0.475,
+            "top3": 0.85,
+            "mean_prob_of_actual_move": 0.3002195190630992,
+            "mean_nll": 1.5902888253871383
+          },
+          "e4 e5 d4 Nc6": {
+            "positions": 50,
+            "coverage": 1.0,
+            "top1": 0.44,
+            "top1_when_covered": 0.44,
+            "top3": 0.66,
+            "mean_prob_of_actual_move": 0.29226266400638895,
+            "mean_nll": 1.960178824390813
+          },
+          "e4 e5 d4 Nf6": {
+            "positions": 30,
+            "coverage": 1.0,
+            "top1": 0.5,
+            "top1_when_covered": 0.5,
+            "top3": 0.7333333333333333,
+            "mean_prob_of_actual_move": 0.40606707421686966,
+            "mean_nll": 1.6838847690743006
+          },
+          "e4 e5 d4 d6": {
+            "positions": 60,
+            "coverage": 1.0,
+            "top1": 0.4166666666666667,
+            "top1_when_covered": 0.4166666666666667,
+            "top3": 0.6666666666666666,
+            "mean_prob_of_actual_move": 0.2653384421085099,
+            "mean_nll": 1.9981799359774812
+          },
+          "e4 e5 d4 exd4": {
+            "positions": 344,
+            "coverage": 1.0,
+            "top1": 0.4563953488372093,
+            "top1_when_covered": 0.4563953488372093,
+            "top3": 0.6831395348837209,
+            "mean_prob_of_actual_move": 0.2849370700323947,
+            "mean_nll": 2.0005567345714006
+          },
+          "e4 e6 d4 d5": {
+            "positions": 40,
+            "coverage": 1.0,
+            "top1": 0.5,
+            "top1_when_covered": 0.5,
+            "top3": 0.6,
+            "mean_prob_of_actual_move": 0.29581981288919973,
+            "mean_nll": 1.8999169726429703
+          },
+          "e4 e6 d4 d6": {
+            "positions": 40,
+            "coverage": 1.0,
+            "top1": 0.525,
+            "top1_when_covered": 0.525,
+            "top3": 0.675,
+            "mean_prob_of_actual_move": 0.28887691252553094,
+            "mean_nll": 1.8998989418167522
+          },
+          "g3 d5 Bg2 e5": {
+            "positions": 30,
+            "coverage": 1.0,
+            "top1": 0.3,
+            "top1_when_covered": 0.3,
+            "top3": 0.6666666666666666,
+            "mean_prob_of_actual_move": 0.17464179821455084,
+            "mean_nll": 2.396799464513063
+          }
+        }
+      },
+      "confidence": [
+        {
+          "range": "0.0-0.2",
+          "positions": 3771,
+          "mean_confidence": 0.14653063399951513,
+          "accuracy": 0.1843012463537523
+        },
+        {
+          "range": "0.2-0.4",
+          "positions": 5274,
+          "mean_confidence": 0.28911434702094885,
+          "accuracy": 0.3253697383390216
+        },
+        {
+          "range": "0.4-0.6",
+          "positions": 2340,
+          "mean_confidence": 0.4860413827404935,
+          "accuracy": 0.5017094017094017
+        },
+        {
+          "range": "0.6-0.8",
+          "positions": 954,
+          "mean_confidence": 0.6898175013255536,
+          "accuracy": 0.6016771488469602
+        },
+        {
+          "range": "0.8-1.0",
+          "positions": 1135,
+          "mean_confidence": 0.9342359439074568,
+          "accuracy": 0.8837004405286344
+        }
+      ]
+    }
+  },
+  "paired_comparison": {
+    "baseline": "classifier (combined baseline)",
+    "candidate": "ranker (experimental)",
+    "only_baseline_correct": 1348,
+    "only_candidate_correct": 2881,
+    "both_correct": 2281,
+    "neither_correct": 6964,
+    "sign_test_p_value": 1.7026829116303822e-125,
+    "candidate_clearly_better": true
+  },
+  "dataset": {
+    "train_games": 1589,
+    "test_games": 398,
+    "train_positions": 51040,
+    "test_positions": 13474,
+    "train_white_positions": 25519,
+    "train_black_positions": 25521,
+    "test_white_positions": 7087,
+    "test_black_positions": 6387,
+    "seed": 42,
+    "test_size": 0.2,
+    "invalid_records_skipped": 0
+  },
+  "warnings": []
+}
